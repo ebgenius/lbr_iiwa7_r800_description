@@ -3,17 +3,17 @@
 <!-- top level -->
 <robot name="iiwa7" xmlns:xacro="http://www.ros.org/wiki/xacro">
 
-    <!-- include the iiwa7 macro -->
-    <xacro:include filename="$(find iiwa7_description)/urdf/iiwa7_macro.xacro" />
+    <!-- include the iiwa 7 R800 macro -->
+    <xacro:include filename="$(find iiwa7_r800_description)/urdf/iiwa7_r800_macro.xacro" />
 
     <!-- arguments -->
     <xacro:arg name="robot_name" default="lbr" />
     <xacro:arg
         name="joint_limits_path"
-        default="$(find iiwa7_description)/config/joint_limits.yaml" />
+        default="$(find iiwa7_r800_description)/config/joint_limits.yaml" />
 
-    <!-- iiwa7 description -->
-    <xacro:iiwa7
+    <!-- iiwa 7 R800 description -->
+    <xacro:iiwa7_r800
         robot_name="$(arg robot_name)"
         joint_limits_path="$(arg joint_limits_path)" />
 </robot>
