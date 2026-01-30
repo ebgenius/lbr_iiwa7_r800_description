@@ -33,7 +33,7 @@ def generate_launch_description() -> LaunchDescription:
                                     FindPackageShare("iiwa7_r800_description")
                                 )
                                 / "urdf"
-                                / "iiwa7.urdf.xacro",
+                                / "iiwa7_r800.urdf.xacro",
                                 " robot_name:=",
                                 LaunchConfiguration("robot_name"),
                             ]
