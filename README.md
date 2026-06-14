@@ -3,7 +3,7 @@ Launch an example using
 
 ```shell
 ros2 launch \
-    iiwa7_r800_description \
+    lbr_iiwa7_r800_description \
     view_robot.launch.py
 ```
 
